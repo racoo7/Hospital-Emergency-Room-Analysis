@@ -78,34 +78,32 @@ This project includes two visual designs:
 A red and white dashboard design focused on
 clear visual highlights and KPI presentation.
 
-![Red Theme](Images/hospital-er-red-theme.webp)
+![Red Theme](Red%20Dashboard%20-%20Hospital%20ER%20Analysis.png)
 
 ### Blue Theme
 A blue and white dashboard design focused on
 a professional and clean visual presentation.
 
-![Blue Theme](Images/hospital-er-blue-theme.webp)
+![Blue Theme](Blue%20Dashboard%20-%20Hospital%20ER%20Analysis.png)
 
 Both themes use the same underlying dataset
 and analytical components.
 
 ## Project Structure
 
-hospital-emergency-room-dashboard/
-
-├── Dashboard/
-│   ├── Red-Theme/
-│   │   └── Hospital-ER-Red-Theme.xlsx
-│   │
-│   └── Blue-Theme/
-│       └── Hospital-ER-Blue-Theme.xlsx
-│
-├── Images/
-│   ├── hospital-er-red-theme.webp
-│   └── hospital-er-blue-theme.webp
-│
-├── README.md
-└── .gitignore
+* **`Dataset/`**
+  * **`Hospital Emergency Room Data.csv`** — Excel workbook with raw data
+* **`Interactive Dashboard/`**
+  * **`Blue Dashboard - Hospital ER Analysis.xlsx`** — Interactive Blue Dashboard for Hospital ER
+  * **`Red Dashboard - Hospital ER Analysis.xlsx`** — Interactive Red Dashboard for Hospital ER
+* **`Images/`**
+  * **`Red Dashboard - Hospital ER Analysis.png`** — Red-Themed Dashboard
+  * **`Blue Dashboard - Hospital ER Analysis.png`** — Blue-Themed Dashboard
+  * **`Hospital_Logo.png`** — Logo for Hospital
+* **`Dashboard pdfs/`**
+  * **`Red Dashboard - Hospital ER Analysis.pdf`** — Red-Themed Dashboard
+  * **`Blue Dashboard - Hospital ER Analysis.pdf`** — Blue-Themed Dashboard
+* **`README.md`** — Project documentation
 
 ## How to Use
 
